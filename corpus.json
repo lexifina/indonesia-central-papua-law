@@ -1,0 +1,21 @@
+{
+ "corpus": "id/central-papua/acts",
+ "path": "indonesia/central-papua/acts",
+ "acts": 11,
+ "future_branch": "future",
+ "publisher": "JDIH Provinsi Papua Tengah (Biro Hukum Sekretariat Daerah Provinsi Papua Tengah)",
+ "name": "Central Papua (Indonesia)",
+ "code": "ID-PT",
+ "language": "id",
+ "coverage": "11 acts, 11 dated versions from 2025-10-17 to 2026-06-03; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2025-10-17",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: JDIH Provinsi Papua Tengah (Biro Hukum Sekretariat Daerah Provinsi Papua Tengah).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
+ }
+}
